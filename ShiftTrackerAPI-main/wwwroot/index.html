@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/site.css">
+    <title>Document</title>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>SHIFTRAC</h1>
+        </header>
+        <div class="requestDiv">
+            <h2>Employees</h2>
+            <button class="requestButton" id="loadEmployees">V</button>
+            <ul id="employeesList"></ul>
+        </div>
+
+        <div class="requestDiv">
+            <h2>Weekly Report</h2>
+            <button class="requestButton" id="loadReport">V</button>
+            <div id="reportList"></div>
+            <ul id="reportEmployees"></ul>
+        </div>
+
+        <div class="requestDiv">
+            <h2>Add Employee</h2>
+            <form id="addEmployeeForm">
+                <input type="text" id="empName" placeholder="Name" required>
+                <input type="number" id="empWage" placeholder="Hourly Wage" step="0.01" required>
+                <input type="number" id="empHours" placeholder="Hours Scheduled" min="0" required>
+                <button type="submit">Add Employee</button>
+            </form>
+           <p id="addEmpMessage"></p>
+        </div>
+
+        <div class="requestDiv">
+            <h2>Delete Employee</h2>
+            <form id="deleteEmpForm">
+                <input type="text" id="delEmpName" placeholder="Name" required>
+                <button type="submit">Delete Employee</button>
+            </form>
+            <p id="delEmpMessage"></p>
+        </div>
+
+
+    </main>
+
+    <script src="js/site.js"></script>
+</body>
+</html>
